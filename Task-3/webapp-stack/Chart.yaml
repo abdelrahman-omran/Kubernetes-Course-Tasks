@@ -1,0 +1,6 @@
+apiVersion: v2
+name: webapp-stack
+description: FastAPI and MySQL stack with replication, RBAC and NetworkPolicy
+type: application
+version: 0.1.0
+appVersion: "task3"

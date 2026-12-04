@@ -1,0 +1,3 @@
+certificates/*.key
+certificates/*.csr
+certificates/*.crt

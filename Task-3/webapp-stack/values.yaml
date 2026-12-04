@@ -1,0 +1,18 @@
+replicas:
+  webappApi: 2
+  mysqlWrite: 1
+  mysqlRead: 2
+
+images:
+  webappApi:
+    repository: webapp-api
+    tag: task3
+  mysql:
+    repository: webapp-mysql
+    tag: task3
+
+storage:
+  pv:
+    size: 2Gi
+  pvc:
+    size: 2Gi
